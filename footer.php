@@ -25,9 +25,9 @@ echo '        </div>';
 
 echo '        <div class="midias-sociais">';
 echo '            <h3>Redes Sociais</h3>';
-echo '            <a href="https://www.facebook.com/descarteconsciente" target="_blank">Facebook</a><br>';
-echo '            <a href="https://www.instagram.com/descarteconsciente" target="_blank">Instagram</a><br>';
-echo '            <a href="https://www.twitter.com/descarteconsc" target="_blank">Twitter (X)</a>';
+echo '            <a href="" target="_blank">Facebook</a><br>';
+echo '            <a href="" target="_blank">Instagram</a><br>';
+echo '            <a href="" target="_blank">Twitter (X)</a>';
 echo '        </div>';
 
 echo '        <div class="direitos">';
